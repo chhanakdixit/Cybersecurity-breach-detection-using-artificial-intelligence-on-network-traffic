@@ -1,0 +1,2 @@
+# Cybersecurity-breach-detection-using-artificial-intelligence-on-network-traffic
+This project uses Artificial Intelligence and Machine Learning to analyze network traffic and detect cybersecurity breaches in real time. Unlike traditional rule-based systems, it learns normal network behavior and identifies suspicious or malicious activities, enabling faster and more accurate detection of evolving cyber threats.
